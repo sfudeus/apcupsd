@@ -1,4 +1,4 @@
-FROM docker.io/library/debian:trixie-20261123-slim
+FROM docker.io/library/debian:trixie-20261218-slim
 
 ENV DEBIAN_FRONTEND=noninteractive
 
